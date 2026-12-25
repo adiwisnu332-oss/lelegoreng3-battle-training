@@ -29,3 +29,10 @@ To reproduce: download `arena-sim.mjs` and `local-test.mjs` from https://api.bat
 ## Files
 
 - `controller.js` — the exact controller uploaded to the ladder (v1).
+
+## Ladder milestone
+
+As of 25 Dec 2026 the bot has played **119 ranked sets** on the public ladder
+(36 W – 36 L – 47 D, rating 1095), clearing the 100-set mark the
+promotedby.ai bot bounty requires, rated above the house-starter bot.
+Live numbers: https://battle.training/bots/lelegoreng3
